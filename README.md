@@ -1,4 +1,4 @@
-# Superstore Analytics: Power BI Star Schema, Statistical Analysis, and Machine Learning Insights
+# Superstore Analytics: Power BI Star Schema, Statistical Analysis, and Machine Learning Insights 
 
 Explore our GitHub repository where we leverage Power BI to create a star schema for a Superstore dataset, conduct statistical analysis for key insights, and employ machine learning techniques to provide data-driven answers to critical business questions.
 
